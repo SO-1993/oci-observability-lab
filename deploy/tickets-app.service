@@ -1,0 +1,13 @@
+[Unit]
+Description=Ticket demo API
+After=network.target
+
+[Service]
+User=opc
+WorkingDirectory=/home/opc/oci-observability-lab
+Environment=EVENT_LOG=/var/log/tickets/events.log
+ExecStart=/opt/tickets-venv/bin/python /home/opc/oci-observability-lab/app/app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=Ticket demo traffic generator
+After=tickets-app.service
+Requires=tickets-app.service
+
+[Service]
+User=opc
+WorkingDirectory=/home/opc/oci-observability-lab
+ExecStart=/opt/tickets-venv/bin/python /home/opc/oci-observability-lab/app/traffic.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
