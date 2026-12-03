@@ -41,7 +41,7 @@ def checkout():
     emit("checkout_started", data["session"], price=price)
     time.sleep(random.uniform(0.05, 0.4))  # pretend to call a payment provider
     latency = round((time.time() - start) * 1000)
-    if random.random() < 0.5:
+    if random.random() < 0.05:
         emit("payment_failed", data["session"], price=price, latency_ms=latency)
         return {"ok": False, "error": "payment declined"}, 402
     emit("ticket_purchased", data["session"], price=price, latency_ms=latency)
