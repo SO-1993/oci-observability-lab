@@ -1,0 +1,12 @@
+# secrets and local config
+.env
+*.key
+*.pem
+wallet/
+*.zip
+
+# Python and local data
+__pycache__/
+*.pyc
+.venv/
+events.log
