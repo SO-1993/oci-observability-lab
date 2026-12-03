@@ -1,0 +1,1 @@
+* * * * * set -a; . /home/opc/oci-observability-lab/.env; set +a; /opt/tickets-venv/bin/python /home/opc/oci-observability-lab/scripts/push_metrics.py >> /tmp/push_metrics.log 2>&1
